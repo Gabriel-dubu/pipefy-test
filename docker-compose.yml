@@ -1,0 +1,12 @@
+services:
+  db:
+    image: postgres:16
+
+    container_name: pipefy_db
+    environment:
+      POSTGRES_DB: pipefy
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+
+    ports:
+      - "5432:5432"
